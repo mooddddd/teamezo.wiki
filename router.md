@@ -14,18 +14,16 @@ Welcome to the teamezo wiki!
 
 
 /profile 
-
-  -/modify
+>   -/modify
 
 
 /board 
-
-  -/list
-  -/view
-  -/write
-  -/modify
-  -/delete
-  -/search
+>   -/list
+>   -/view
+>   -/write
+>   -/modify
+>   -/delete
+>   -/search
 
 
 /chat
@@ -38,7 +36,6 @@ Welcome to the teamezo wiki!
 
 
 /admin
-
-  -/user
-  -/category
-  -/content
+>   -/user
+>   -/category
+>   -/content
