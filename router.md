@@ -14,10 +14,12 @@ Welcome to the teamezo wiki!
 
 
 /profile 
+
   -/modify
 
 
 /board 
+
   -/list
   -/view
   -/write
@@ -36,6 +38,7 @@ Welcome to the teamezo wiki!
 
 
 /admin
+
   -/user
   -/category
   -/content
