@@ -2,11 +2,21 @@ Welcome to the teamezo wiki!
 
 
 /
+
+
 /login
+
+
 /singup
+
+
 /welcome
+
+
 /profile 
   -/modify
+
+
 /board 
   -/list
   -/view
@@ -14,9 +24,17 @@ Welcome to the teamezo wiki!
   -/modify
   -/delete
   -/search
+
+
 /chat
+
+
 /qna
+
+
 /notice
+
+
 /admin
   -/user
   -/category
