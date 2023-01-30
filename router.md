@@ -18,12 +18,12 @@ Welcome to the teamezo wiki!
 
 
 /board 
->   -/list
->   -/view
->   -/write
->   -/modify
->   -/delete
->   -/search
+>   /list
+>   /view
+>   /write
+>   /modify
+>   /delete
+>   /search
 
 
 /chat
