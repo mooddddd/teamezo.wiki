@@ -24,20 +24,26 @@
 * ### 은지
 <br>
 :blush: To-do : <br><br>
-     1. <br><br>
-     2. <br><br> 
-     3. <br><br>
+    * 1. 팀회의 진행 <br><br>
+    * 2. 라우터 구성 <br><br>
+    * 3. 스키마 구성 <br><br>
+    * 4. 홈페이지 디자인 초기설계 <br><br>
 <br>
 <br>
 :+1: Done : 
+    * 1. 라우터 구성 컨펌필요 <br><br>
+    * 2. 스키마 구성 컨펌필요 <br><br>
+    * 3. 스키마 추가 설계 컨펌필요 <br><br>
+    * 4. 홈페이지 디자인 초기설계 (Figma 사용)
 <br>
 <br>
-:black_circle: 
+:black_circle: Issue : <br><br>
 <br>
 <br>
 :receipt: review : 
-*  <br><br>
-*  <br><br>
+* 대댓글 스키마 이해가 조금 필요하다
+* 디자인을 어떻게 해도 촌스러운 느낌이 나서 조금 힘들었다,,,, 창작의 고통
+* 깃을 한 번 터뜨려서 많이 난감했다... 
 <br>
 <br>
 
