@@ -12,4 +12,11 @@
 일자상태 일 때 부터,  작업을 시작해야 한다!!!
 (push 랑 main 은 같이 쓰지마라!!)
 
+- Terminal 3개 열기 
+
+ - front 
+ - back
+ - github
+ -> github(directory : 최상위 디렉토리, .git 있는 디렉토리)
+
 Git 사용방법
