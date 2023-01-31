@@ -1,23 +1,22 @@
 ### `23.01.30 (1일차)`<br>
 * ### 찬수
 <br>
-:blush: To-do : 
+:blush: To-do : <br><br>
     * 1. 팀회의 진행 <br><br>
     * 2. 라우터 구성 <br><br>
     * 3. 스키마 구성 <br><br>
     * 4. 스키마 추가 설계 <br><br>
 <br>
 <br>
-:+1: Done : 
-    * 2. 라우터 구성 컨펌필요 <br><br>
-    * 3. 스키마 구성 컨펌필요 <br><br>
-    * 4. 스키마 추가 설계 컨펌필요 <br><br>
+:+1: Done : <br><br>
+    * 1. 라우터 구성 컨펌필요 <br><br>
+    * 2. 스키마 구성 컨펌필요 <br><br>
+    * 3. 스키마 추가 설계 컨펌필요 <br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
-:receipt: review : 
-
-    * 1. 내가 잘할 수 있는지 걱정이다. 그래서 열심히라도 해보려고한다.<br><br>
+:receipt: review : <br><br>
+* 내가 잘할 수 있는지 걱정이다. 그래서 열심히라도 해보려고한다.
 
 <br>
 <br>
