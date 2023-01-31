@@ -76,3 +76,324 @@
 <br>
 
 ***
+
+### `23.01.31 (2일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* 
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : 
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+<br>
+<br>
+:receipt: review : 
+* <br>
+* <br>
+* <br>
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. 홈페이지 디자인 초기 설계<br><br>
+    * 2. 프론트 디렉토리 구조 설계에 따른 HTML 만들기<br><br>
+<br>
+<br>
+:+1: Done :<br><br>
+    * 1. 홈페이지 디자인 초기 설계 완료<br><br>
+    * 2. 프론트 디렉토리 구조 설계 완료<br><br>
+    * 3. footer.html / login.html / welcome.html 구성완료(기능구현X) <br><br>
+
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * ❌ ❌ ❌ ❌ <br><br>
+
+<br>
+<br>
+:receipt: review :<br><br>
+    * 오랜만에 HTML은 역시 어색했다. 조금더 하다보면 다시 익숙해질것같다.<br><br>
+    * 총 화면구성 23개의 HTML 파일이 나왔는데 사실 좀 걱정이다<br><br>
+    * 화이팅<br><br>
+<br>
+<br>
+
+***
+
+***
+
+### `23.02.01 (3일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* 
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : 
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+<br>
+<br>
+:receipt: review : 
+* <br>
+* <br>
+* <br>
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done :<br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * <br><br>
+<br>
+<br>
+:receipt: review :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+
+***
+
+***
+
+### `23.02.02 (4일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* 
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : 
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+<br>
+<br>
+:receipt: review : 
+* <br>
+* <br>
+* <br>
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done :<br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * <br><br>
+<br>
+<br>
+:receipt: review :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+
+***
+
+***
+
+### `23.02.03 (5일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* 
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : 
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+<br>
+<br>
+:receipt: review : 
+* <br>
+* <br>
+* <br>
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done :<br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * <br><br>
+<br>
+<br>
+:receipt: review :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+
+***
