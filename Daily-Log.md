@@ -183,25 +183,35 @@
 * ### 은지
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+    * 1. html 완성하기 - notice, qna, board 부분
+    * 2. html에 들어갈 js 생성
 <br>
 <br>
 :+1: Done : 
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+
+    * 1. notice & qna html 완료 : 두 개가 폼이 완전히 같아서 layout만 설정해서 include로 넣어 놓음.
+
+  - noticeWrite.html / qnaWrite.html
+
+  - noticeList.html / qnaList.html
+
+  - noticeEdit.html / qnaEdit.html
+
+  **qna랑 notice 글쓰기 버튼 이슈 있으므로 꼭 기억하고 수정해야 함**
+
+    * 2. layout - editForm.html 추가 작업 완료
+
 <br>
 <br>
 :black_circle: Issue : <br><br>
+1. qan 디렉터리 내용이 notice랑 완전 같아서 수정해야 하는데, 글쓰기 버튼 어떻게 처리할 지 생각하고 수정해야 함
+2. listForm 내용들은 가라로 넣어준 것이라서 나중에 백이랑 연결할 때 nunjucks 문법 먹도록 처리해줘야 함
+3. wirte(layout) page html 내 button에 의도치 않은 css 들어감,, 아마 header.css 때문인 것 같아용 이거 나중에 수정 필요!
 <br>
 <br>
 :receipt: review : 
-* <br>
-* <br>
+* <br> 자바스크립트 구현이 너무너무 어려웠다. append로 option 엘리먼트 추가하고 얘네를 없애야 하는데, 부모를 자꾸 없애서 카테고리가 통째로 없어지는 현상에서 벗어나질 못했음... querySelectAll로 불러오고 [] 배열에 담긴 애들이기 때문에 얘네 length를 0으로 주는 방법을 사용함
+* <br> html를 구성할 때 필요한 기능들이 생각보다 짜잘하게 있어서 수정이 자꾸 들어가게 된다. 그때그때 수정해야 하는지, 아예 처음부터 각잡고 제대로 만들어야 하는지 아직도 헷갈림
 * <br>
 <br>
 <br>
