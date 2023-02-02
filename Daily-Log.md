@@ -220,27 +220,27 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
+    * 1. html 화면 구성하기<br><br>
     * 2. <br><br>
     * 3. <br><br>
     * 4. <br><br>
 <br>
 <br>
 :+1: Done :<br><br>
-    * 1. <br><br>
+    * 1. admin User/UserEdit/Board 구성완료<br><br>
     * 2. <br><br>
 
 <br>
 <br>
 :black_circle: Issue :<br><br>
-    * <br><br>
+    * ❌ ✖️ ❌ ✖️ ❌ ✖️ ❌ ✖️ ❌ ✖️ <br><br>
 <br>
 <br>
 :receipt: review :<br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
+    * 처음에 작업의 방향성을 잘잡은것 같다.<br><br>
+    * 다른팀보다 뒤쳐져있다는 느낌은 들지만<br><br>
+    * 더 빨리갈수있다고 생각이든다<br><br>
+    * 역시 모든작업에는 계획수립이 정말중요하다<br><br>
 <br>
 <br>
 
