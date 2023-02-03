@@ -81,21 +81,20 @@
 * ### 찬수
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+    * 1. 디자인된 페이지별 html 만들기<br><br>
+    * 2. html 페이지별 작업구분하기<br><br>
+    * 3. html, css 작업시작<br><br>
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
+    * 1. layout/header.html 구현<br><br>
+    * 2. layout/adminSide.html 구현<br><br>
+    * 3. user/profileedit.html 구현<br><br>
 <br>
 <br>
-:black_circle: Issue : <br><br>
-:receipt: review : <br><br>
-* 
+:black_circle: Issue : X <br><br>
+:receipt: review : 
+* 다른 팀보다 늦은거 처럼 보여 조금 조급해진다.<br><br>
 
 <br>
 <br>
@@ -161,21 +160,19 @@
 * ### 찬수
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+    * 1. 주간 보고서 작성<br><br>
+    * 2. 작업 구분해놓은 html파일들 완성시키기<br><br>
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
+    * 1. 주간보고서 제출완료<br><br>
+    * 2. profile.html 완료<br><br>
 <br>
 <br>
-:black_circle: Issue : <br><br>
+:black_circle: Issue : X <br><br>
 :receipt: review : <br><br>
-* 
+* 우리 팀의 작업이 빠르다고 하는데, 아직은 잘 모르겠다. 그래도 시간이 나면 TDD에대해 학습하고 적용시켜봐야겠다.
+* 디자인 측면에서 조금 수정을 하고 싶은데, 매일 조금씩 고쳐봐야겠다.
 
 <br>
 <br>
@@ -252,21 +249,21 @@
 * ### 찬수
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+    * 1. join.html 만들기<br><br>
+    * 2. 프론트 서버 흐름 구조 그리기<br><br>
+    * 3. 프론트 서버, 라우터 만들기<br><br>
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
+    * 1. join.html 완료<br><br>
+    * 2. 프론트 서버 흐름 구조 그리기<br><br>
+    * 3. 스키마 검수 완료<br><br>
 <br>
 <br>
-:black_circle: Issue : <br><br>
+:black_circle: Issue : X <br><br>
 :receipt: review : <br><br>
-* 
+* 프론트 서버에 대해 생각할게 많다.
+* 추가 기능을 구현할 때마다 테이블이 변경되거나 추가된다는 것을 알았고, 효율적인 스키마는 코드를 짧게 해준다는 점을 이해했다.
 
 <br>
 <br>
@@ -333,21 +330,22 @@
 * ### 찬수
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+    * 1. 프론트 서버 흐름 이해하기<br><br>
+    * 2. 프론트 서버 기초 구조 설계<br><br>
+    * 3. 프론트 서버 작업 분배하기<br><br>
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
+    * 1. 프론트 서버 흐름 이해하기<br><br>
+    * 2. html화면 수정하기<br><br>
 <br>
 <br>
-:black_circle: Issue : <br><br>
+:black_circle: Issue : XXX <br><br>
 :receipt: review : <br><br>
-* 
+* 서버의 흐름은 이해했지만, 팀원들도 다같이 이해했는지 얘기해봐야겠다.
+* 내가 너무 독단적으로 진행하는 것인지, 잘하고 있는 건지 걱정이 많이 된다.
+* 시간이 촉박했지만 1주가 늘어나면서 여유가 생겼다. 그래도 마감기한보다 일찍 끝내기위해 주말동안 준비를 철저히 해와야겠다.
+* 화면의 구성이 조금 아쉬우니 야금야금 건드려 해결해봐야겠다.
 
 <br>
 <br>
