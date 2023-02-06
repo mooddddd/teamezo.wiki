@@ -298,27 +298,27 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. SQL 구문 공부<br><br>
+    * 2. API 공부<br><br>
     * 3. <br><br>
     * 4. <br><br>
 <br>
 <br>
 :+1: Done :<br><br>
-    * 1. <br><br>
+    * 1. ❌ ❌ ❌ <br><br>
     * 2. <br><br>
 
 <br>
 <br>
 :black_circle: Issue :<br><br>
-    * <br><br>
+    * ❌ ❌ ❌  <br><br>
 <br>
 <br>
 :receipt: review :<br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
+    * 1주일의 시간이 더생겨서 심적 여유가 생겼다<br><br>
+    * 다음주에 진행할 백앤드 부분에서 자바스크립트진행시 어리버리 할까봐<br><br>
+    * 부족한 SQL과 API쪽 공부를 했다.. SQL은 구문위주로 예시를통해 공부하였고<br><br>
+    * API는 문서를 읽어보았다 하루만에 되지는 않지만 뜻깊었다.<br><br>
 <br>
 <br>
 
@@ -380,25 +380,27 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
+    * 1. main.html 구성하기<br><br>
     * 2. <br><br>
     * 3. <br><br>
     * 4. <br><br>
 <br>
 <br>
 :+1: Done :<br><br>
-    * 1. <br><br>
+    * 1. main.html 구성완료<br><br>
     * 2. <br><br>
 
 <br>
 <br>
 :black_circle: Issue :<br><br>
+    * Content쪽 화면구성을 할때 CSS : display:grid를 통해 했는데<br><br>
+    * 깔끔하게 되긴하지만 화면을 나눌때 많은 이슈(grid 배치)가 있었다.<br><br>
     * <br><br>
 <br>
 <br>
 :receipt: review :<br><br>
-    * <br><br>
-    * <br><br>
+    * 항상 화면구성할때 display:flex로만 하였는데 grid도 유용한것같다.<br><br>
+    * 바둑판처럼 구성할때 쓰면 좋을것같다.<br><br>
     * <br><br>
     * <br><br>
 <br>
