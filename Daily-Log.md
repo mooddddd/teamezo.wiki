@@ -435,14 +435,14 @@
 * ### 은지
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
+    * 1. 해쉬태그 백으로 보낼 수 있게 데이터 가공하기<br><br>
     * 2. <br><br>
     * 3. <br><br>
     * 4. <br><br>
 <br>
 <br>
 :+1: Done : 
-    * 1. <br><br>
+    * 1. 객체 공부<br><br>
     * 2. <br><br>
     * 3. <br><br>
     * 4. <br><br>
@@ -452,7 +452,7 @@
 <br>
 <br>
 :receipt: review : 
-* <br>
+* 괜히 a 태그에 담았나보다.... <br>
 * <br>
 * <br>
 <br>
@@ -517,16 +517,16 @@
 * ### 은지
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
+    * 1. router 및 front 기능 구현(board)<br><br>
     * 2. <br><br>
     * 3. <br><br>
     * 4. <br><br>
 <br>
 <br>
 :+1: Done : 
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
+    * 1. board/list 좋아요 누르면 이미지 변경(src값 바뀌도록 해서 구현)<br><br>
+    * 2. board/write submit 클릭하면 내보낼 데이터 취합<br><br>
+    * 3. 자바스크립트 dom 공부<br><br>
     * 4. <br><br>
 <br>
 <br>
@@ -534,9 +534,9 @@
 <br>
 <br>
 :receipt: review : 
-* <br>
-* <br>
-* <br>
+* 쿼리스트링 공부를 많이 해야겠다. 더불어 한 페이지에 여러가지 정보를 불러오는 데에 좀 헷갈리는 부분이 많음<br>
+* 백과 연결이 안 된 상태에서 데이터를 내보내고 불러오는? 과정이 눈으로 보이지 않으면 생각하기가 좀 어려움<br>
+* 자바스크립트 너무 어렵다<br>
 <br>
 <br>
 
