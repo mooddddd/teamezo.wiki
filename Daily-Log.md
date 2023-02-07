@@ -407,3 +407,167 @@
 <br>
 
 ***
+
+### `23.02.06 (6일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : XXX <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : 
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+<br>
+<br>
+:receipt: review : 
+* <br>
+* <br>
+* <br>
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done :<br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+:receipt: review :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+
+***
+
+### `23.02.07 (7일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : XXX <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done : 
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+<br>
+<br>
+:receipt: review : 
+* <br>
+* <br>
+* <br>
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+    * 4. <br><br>
+<br>
+<br>
+:+1: Done :<br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+:receipt: review :<br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+    * <br><br>
+<br>
+<br>
+
+***
