@@ -462,15 +462,15 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. router / DOM / ORM 에대한 전반적인 이해<br><br>
+    * 2. login : front < - > back 더미데이터 넣은 후 출력확인<br><br>
     * 3. <br><br>
     * 4. <br><br>
 <br>
 <br>
 :+1: Done :<br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. userid,userpw 더미데이터 넣어서 확인 / token값 이동완료 -> main 이동완료<br><br>
+    * 2. DOM / ORM 조금이해.. router는 조금미숙<br><br>
 
 <br>
 <br>
@@ -478,13 +478,15 @@
     * <br><br>
     * <br><br>
     * <br><br>
+    * <br><br>
 <br>
 <br>
 :receipt: review :<br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
+* 디렉토리가 많아지니 경로가 많이헷갈린다.<br><br>
+    * front에서 back으로 안넘어 가고 더미데이터를 이용하여 테스트 구현만 했는데<br><br>
+    * 처음에 무슨말인지 몰라서 많이 헤맸다<br><br>
+    * 2시간 찬수님 특강을 들어서 조금이해가 됐다.<br><br>
+    
 <br>
 <br>
 
@@ -544,28 +546,28 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
-    * 4. <br><br>
+    * 1. /user/join , /user/profile , /user/profileEdit , /user/welcome-> token 유무에 따른 화면출력<br><br>
+    * 2. router에대한 이해!!!<br><br>
 <br>
 <br>
 :+1: Done :<br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. get post /join 회원가입 완료 후 token값을 주었다. /user/welcome으로 이동<br><br>
+    * 2. get post /profile -> token 값 없으면 error페이지 , 있으면 token값으로 user정보를 가져온다.<br><br>
+    * 3. get post /profileEdit -> 출력된 이미지 수정시 , 값을 가지고 main으로 이동한다.(검증X 화면 잘넘어감..)<br><br>
+    * 4. 진짜진짜 router에대한 이해!!<br><br>
 
 <br>
 <br>
 :black_circle: Issue :<br><br>
-    * <br><br>
-    * <br><br>
+    * "Cannot set headers after they are sent to the client" 에러를 처음보았는데..<br><br>
+    * 조건문을 잘못걸어 응답이 두번오게 되어 발생한 문제였다.<br><br>
     * <br><br>
 <br>
 <br>
 :receipt: review :<br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
+    * 바보가 된 느낌이었다. router에대해 이해를 못하니 흐름을 이해할수없었다.<br><br>
+    * 찬수님 발목붙잡고 front server가 시작되는 시점부터 차근차근 이해했다..<br><br>
+    * 더 잘해야겠다..<br><br>
     * <br><br>
 <br>
 <br>
