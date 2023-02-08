@@ -573,3 +573,203 @@
 <br>
 
 ***
+
+
+### `23.02.08 (8일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. profile 페이지 내가 작성한 글 / 내가 작성한 댓글 / 좋아요 누른 글 클릭시 화면에 값이 출력되게<br><br>
+    * 2. 내가 작성한 글 / 댓글 / 좋아요누른 글 페이징처리해보기<br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. 각각의 탭을 눌렀을때 nunjucks로 처리되어 값이 출력되는걸 확인함.<br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue :<br><br>
+    * 1.  nunjucks 문법 숙지 미숙!(내가 생각했던것보다 상당히 많았다)<br><br>
+:receipt: review : <br><br>
+    * 1.  nunjucks로 html에서 값을 뿌려줄때, 내가아는 지식으로는
+    * 2.  표현의 한계가 있었다. 나름 꼼수를 쓰긴했지만 이게 맞는건가 싶기도하다..<br><br>
+    * 3.  다른개발자들이라면 어떻게했을까?
+* <br><br>
+
+<br>
+<br>
+
+***
+
+### `23.02.10 (10일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+***
+### `23.02.09 (9일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+***
