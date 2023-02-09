@@ -643,7 +643,7 @@
 
 ***
 
-### `23.02.10 (10일차)`<br>
+### `23.02.09 (9일차)`<br>
 * ### 찬수
 <br>
 :blush: To-do : <br><br>
@@ -689,26 +689,32 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
-    * 3. <br><br>
+    * 1. front -> join 중복아이디,비밀번호 중복값 확인(값 다를시 틀리다고 값나옴)<br><br>
+    * 2. front -> join 약관동의 체크 안되면 회원가입 X<br><br>
+    * 3. back directory 구성<br><br>
+    * 4. front -> back axios login 요청시 , 요청 응답<br><br>
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. front -> join 중복아이디,비밀번호 중복값 확인 완료(값 다를시 틀리다고 값나옴)<br><br>
+    * 2. front -> join 약관동의 체크 안되면 회원가입 X<br><br>
+    * 3. back directory 구성 완료<br><br>
+    * 4. front -> back axios login 요청시 , 요청 응답 확인 완료<br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
+    * 1. back directory 레이아웃 구성할때 많이 안해봐서 어려움을 겪음<br><br>
 :receipt: review : <br><br>
-* <br><br>
-* <br><br>
+    *  back server 열때 front쪽이랑 문제가 생길까봐 많이걱정했다.<br><br>
+    *  이해하면서 많이 쳐볼껄.. 후회하는중이다.<br><br>
+    *  만들어놓고 에러나는 부분을 찬수님과 해결해나갔다... 조금재밌다 아주조금..<br><br>
+    *  내일부터 본격적으로 back-End 쭉쭉 해나가야겠다..<br><br>
 
 <br>
 <br>
 
 ***
-### `23.02.09 (9일차)`<br>
+### `23.02.10 (10일차)`<br>
 * ### 찬수
 <br>
 :blush: To-do : <br><br>
