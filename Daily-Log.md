@@ -746,13 +746,13 @@
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. qna list, view router 설정 완료<br><br>
+    * 2. ORM 테이블 구현 완료 => 피그마에 테이블 상황 올려놨어욤 <br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
 :receipt: review : <br><br>
-* <br><br>
+* hasMany, belongsTo, belongsToMant 열심히 썼다... 과연 잘 구현될지 걱정된다ㅠㅠ<br><br>
 * <br><br>
 
 <br>
