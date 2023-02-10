@@ -605,8 +605,8 @@
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. boardWrite page에서 가변적인 카테고리 데이터에 따라 선택 가능하게 설정(js 사용)<br><br>
+    * 2. boardList 카테고리 + 글 리스트 데이터 불러와서 자동으로 메뉴 그리게 설정(nunjucks 사용)<br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
@@ -673,8 +673,10 @@
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. board View page 답글쓰기 버튼 누르면 답글을 쓸 수 있는 칸(div)가 나타나도록 설정 완료<br><br>
+    * 2. board Write 데이터 보낼 수 있도록 axios 사용(확인해봐야 함)<br><br>
+    * 3. notice list page nunjucks 설정 완료<br><br>
+    * 4. notice front router 설정 완료<br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
