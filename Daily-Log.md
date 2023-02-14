@@ -762,6 +762,206 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
+    * 1. BACK / -> Login 기능구현<br><br>
+    * 2. BACK / -> Join 기능구현<br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. BACK / -> Login 기능구현 <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+    * 1. 코드는 완벽한데 값이 잘 안넘어간다? HTML쪽 의심 해보십시요.. Amen..<br><br>
+:receipt: review : <br><br>
+* 정말 별거 아닌 이유들로 시간이 많이끌린다.. 단순 오타? 오타도 아니다.. 오기입으로 인해<br><br>
+* 2시간정도를 해매고 있으니 너무 답답했다.. 작업속도좀 올려야겠다<br><br>
+
+<br>
+<br>
+
+***
+
+***
+### `23.02.13 (11일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. BACK / -> Join 기능구현<br><br>
+    * 2. BACK / -> Profile 기능구현<br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. Profile Page 작성한 글 출력완료 <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* 하나하나 작업을 하다보면 정말 조그마한것들이 보인다.. 짜잘한것들<br><br>
+* 처리하는데도 시간이 훌쩍훌쩍지나간다..<br><br>
+
+<br>
+<br>
+
+***
+
+***
+### `23.02.14 (12일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+    * 1. BACK / -> Join 기능구현<br><br>
+    * 2. BACK / -> Login KaKao<br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. BACK / -> Join 기능구현<br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* 드디어 Join 완료.. Kakao 로그인 , 회원가입도 거의다 했는데<br><br>
+* 막히는부분이 잘 해결이되지 않는다..<br><br>
+
+<br>
+<br>
+
+***
+
+### `23.02.15 (13일차)`<br>
+* ### 찬수
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+    * 3. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+* ### 은지
+<br>
+:blush: To-do : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:+1: Done : <br><br>
+    * 1. <br><br>
+    * 2. <br><br>
+<br>
+<br>
+:black_circle: Issue : <br><br>
+:receipt: review : <br><br>
+* <br><br>
+* <br><br>
+
+<br>
+<br>
+
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
     * 1. <br><br>
     * 2. <br><br>
     * 3. <br><br>
