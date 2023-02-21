@@ -880,8 +880,8 @@
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. back board/list 게시글 리스트 및 좋아요 표시 post 완료<br><br>
+    * 2. board/view content DB로 보내기 완료<br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
@@ -946,8 +946,8 @@
 <br>
 <br>
 :+1: Done : <br><br>
-    * 1. <br><br>
-    * 2. <br><br>
+    * 1. board/list 페이징 완료(찬수님이 도와주심)<br><br>
+    * 2. board/view content 부분 DB에서 불러오는 거 완료<br><br>
 <br>
 <br>
 :black_circle: Issue : <br><br>
